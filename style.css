@@ -1,0 +1,112 @@
+body{
+    max-width:1500px ;
+    
+    margin: 0 auto;
+    padding:0 ;
+    background-image: url("./video/pedkj.gif");
+height: 100vh;
+  background-repeat: no-repeat;
+  background-size:cover ;
+}
+.container{
+    width: 100%;
+    margin:0 auto ;
+  padding-left: 20px;
+  
+
+}
+
+video{
+    z-index: 12;
+    cursor: pointer;
+}
+.result  {
+ width: 1500;
+ height: 1300px; 
+ font-size: 25px;
+ display: flex;
+ justify-content:space-around;
+ align-items: center;
+ flex-wrap: wrap;
+  
+  font-size:40px ;
+  color: rgb(16, 29, 215);
+  gap: 30px;
+ 
+}
+
+
+.result img {
+ width: 400px;
+ height: 400px;
+ font-size: 25px;
+ border-radius:400px ;
+ border:4px solid pink ;
+ 
+
+ 
+}
+.at img{
+  display: flex;
+  flex-wrap: wrap;
+box-shadow:20px 20px 50px 20px orchid ;
+  border-radius:400px ;
+
+}
+
+.at h3{
+    position: absolute;
+    top: 5px;
+    left: 5px;
+
+}
+
+.jazuu{
+
+
+}
+.at{
+    position: relative;
+    width: 300;
+  height: 200px;
+  color: rgb(6, 6, 6);
+  font-size:30px ;
+  position: relative;
+  
+ 
+}
+
+  
+
+
+.text{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.btn{
+  
+   display: flex;
+   align-items: center;
+   margin-top:30px ;
+   color:rgb(208, 60, 15);
+   
+}
+.btn1{
+    width:100px ;
+   height: 50px;
+   margin-top:20px ;
+   background-color:pink;
+   color: blue;
+   font-size: 20px;
+   border: 2px solid rgb(211, 19, 192);
+   border-radius :16px ;
+   position: absolute;
+   top: 250px;
+   left: 270px;
+}
+
+
+
+
+

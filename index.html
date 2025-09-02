@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="item"></div>
+<div class="container result" ></div>
+
+<audio id="bg-music" loop>
+  <source src="./audio/OST_Легенда_о_Ми_Юэ_—_傳奇_www_lightaudio_ru_3.mp3" type="audio/mpeg">
+  
+</audio>
+
+<script>
+  // Колдонуучу биринчи аракет жасаганда музыка ойнойт
+  document.body.addEventListener('click', function playMusic() {
+    const audio = document.getElementById('bg-music');
+    audio.play();
+    // Функцияны кайра чакырбоо үчүн окуяны өчүрөбүз
+    document.body.removeEventListener('click', playMusic);
+  });
+</script>
+
+<p></p>
+    <script src="index.js"></script>
+</body>
+</html>
